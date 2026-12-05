@@ -19,7 +19,7 @@ Futuristic Termux tool, package, dependency, and library manager with an interac
 
 ## Quick Install (Termux)
 ```bash
-git clone [https://github.com/codexbd04/Termux-tools-management-.git](https://github.com/codexbd04/Termux-tools-management-.git)
+git clone https://github.com/codexbd04/Termux-tools-management-.git
 cd Termux-tools-management-
 chmod +x Termux-management.sh
 cp Termux-management.sh "$PREFIX/bin/codexbd"
