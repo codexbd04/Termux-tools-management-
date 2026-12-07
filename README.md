@@ -22,6 +22,4 @@ Futuristic Termux tool, package, dependency, and library manager with an interac
 git clone https://github.com/codexbd04/Termux-tools-management-.git
 cd Termux-tools-management-
 chmod +x Termux-management.sh
-cp Termux-management.sh "$PREFIX/bin/codexbd"
-chmod +x "$PREFIX/bin/codexbd"
-codexbd
+bash Termux-management.sh
